@@ -1,16 +1,62 @@
-## Hi there 👋
+<div align="center">
+<img src="assets/banner.svg" width="100%" alt="Dhruv Chaurasia — Java Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=550&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+TypeScript;Design.+Develop.+Deliver." alt="Java Full Stack Developer" />
+<br/>
+<a href="https://www.linkedin.com/in/dhruvchaurasia38/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
+</div>
 
-<!--
-**DhruvChaurasia3418/DhruvChaurasia3418** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌙 About me
 
-Here are some ideas to get you started:
+I'm Dhruv Chaurasia, a Java Full Stack Developer focused on building end-to-end web applications with Spring Boot and React.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```java
+public record Developer(String name, String role, String[] stack) {
+    public static Developer dhruv() {
+        return new Developer("Dhruv Chaurasia", "Full Stack Developer",
+            new String[]{"Java", "Spring Boot", "React"});
+    }
+}
+```
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## ⚡ Technology stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| Backend | <img src="https://skillicons.dev/icons?i=java,spring,hibernate" alt="Java, Spring, Hibernate" /><br/>Spring Boot · Spring MVC · Spring Security · JPA · REST APIs · Microservices |
+| Frontend | <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap,redux" alt="React, TypeScript, JavaScript, HTML, CSS, Bootstrap, Redux" /> |
+| Data | <img src="https://skillicons.dev/icons?i=mysql,postgres,redis" alt="MySQL, PostgreSQL, Redis" /> |
+| Build & tools | <img src="https://skillicons.dev/icons?i=git,github,gradle,maven,postman,vscode,idea,docker" alt="Git, GitHub, Gradle, Maven, Postman, VS Code, IntelliJ IDEA, Docker" /> |
+| Testing | JUnit |
+
+## 🏯 Engineering focus
+
+- Backend: RESTful services, Spring Security, JPA, Hibernate and microservices.
+- Frontend: React, TypeScript and Redux.
+- Data: relational databases and Redis.
+- Quality: JUnit, version control and reproducible builds.
+
+## 🚀 Projects
+
+Explore my [public repositories](https://github.com/DhruvChaurasia3418?tab=repositories).
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+## 📊 GitHub activity
+
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=DhruvChaurasia3418&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DhruvChaurasia3418&layout=compact&theme=tokyonight&hide_border=true" alt="Most used repository languages" />
+<br/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=DhruvChaurasia3418&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+</div>
+
+## 🐍 Contribution animation
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhruvChaurasia3418/DhruvChaurasia3418/output/github-contribution-grid-snake-dark.svg" />
+<img alt="Animated contribution snake" src="https://raw.githubusercontent.com/DhruvChaurasia3418/DhruvChaurasia3418/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<img src="assets/footer.svg" width="100%" alt="Keep learning. Keep building." />
