@@ -1,6 +1,6 @@
 <div align="center">
 <img src="assets/banner.svg" width="100%" alt="Dhruv Chaurasia — Java Full Stack Developer" />
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=550&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React+%7C+TypeScript;Design.+Develop.+Deliver." alt="Java Full Stack Developer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=550&lines=Java+Full+Stack+Developer;Java+%7C+Spring+Boot+%7C+React;Design.+Develop.+Deliver." alt="Java Full Stack Developer" />
 <br/>
 <a href="https://www.linkedin.com/in/dhruvchaurasia38/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 </div>
@@ -8,6 +8,9 @@
 ## `01` — $ whoami
 
 I build across the stack — from Java and Spring Boot services to React and TypeScript interfaces. My focus is clean architecture, secure APIs, reliable data access and maintainable code.
+
+<details>
+<summary>☕ View my developer identity in Java</summary>
 
 ```java
 public record Developer(String name, String role, String[] stack) {
@@ -17,20 +20,36 @@ public record Developer(String name, String role, String[] stack) {
     }
 }
 ```
+</details>
+
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## `02` — $ cat tech-stack
+## `02` — Skills & technologies
 
-| Domain | Technologies |
-| :--- | :--- |
-| Backend | <img src="https://skillicons.dev/icons?i=java,spring,hibernate" alt="Java, Spring, Hibernate" /><br/>Spring Boot · Spring MVC · Spring Security · JPA · REST APIs · Microservices |
-| Frontend | <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,bootstrap,redux" alt="React, TypeScript, JavaScript, HTML, CSS, Bootstrap, Redux" /> |
-| Data | <img src="https://skillicons.dev/icons?i=mysql,postgres,redis" alt="MySQL, PostgreSQL, Redis" /> |
-| Build & tools | <img src="https://skillicons.dev/icons?i=git,github,gradle,maven,postman,vscode,idea,docker" alt="Git, GitHub, Gradle, Maven, Postman, VS Code, IntelliJ IDEA, Docker" /> |
-| Testing | JUnit |
+| Backend | Frontend | Databases |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=java,spring,hibernate&amp;perline=3" alt="Java, Spring, Hibernate" /> | <img src="https://skillicons.dev/icons?i=react,js,ts,html,css,bootstrap,redux&amp;perline=3" alt="React, JavaScript, TypeScript, HTML5, CSS3, Bootstrap, Redux" /> | <img src="https://skillicons.dev/icons?i=mysql,postgres,redis&amp;perline=3" alt="MySQL, PostgreSQL, Redis" /> |
+| Spring Boot · MVC · Security · JPA · REST APIs · Microservices | React · Redux · JavaScript · TypeScript | MySQL · PostgreSQL · Redis |
 
-## `03` — Engineering mindset
+### IDEs & developer tools
+
+<div align="center">
+
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-1a1b26?style=for-the-badge&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+<img src="https://skillicons.dev/icons?i=git,github,maven,gradle,docker" alt="Git, GitHub, Maven, Gradle, Docker" />
+
+![JUnit](https://img.shields.io/badge/Testing-JUnit-25A162?style=flat-square&logo=junit5&logoColor=white)
+
+</div>
+
+<details>
+<summary>🧩 Engineering mindset & application architecture</summary>
+
+
 
 - Backend: RESTful services, Spring Security, JPA, Hibernate and microservices.
 - Frontend: React, TypeScript and Redux.
@@ -41,13 +60,15 @@ public record Developer(String name, String role, String[] stack) {
 <img src="assets/architecture.svg" width="100%" alt="React client, Spring Boot API, persistence and data layer" />
 </div>
 
-## `04` — $ ls projects
+</details>
+
+## `03` — $ ls projects
 
 [![Explore repositories](https://img.shields.io/badge/Explore%20my%20repositories-1a1b26?style=for-the-badge&logo=github&logoColor=7dcfff)](https://github.com/DhruvChaurasia3418?tab=repositories)
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## `05` — $ git log --stat
+## `04` — GitHub statistics
 
 <div align="center">
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DhruvChaurasia3418&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
@@ -56,11 +77,16 @@ public record Developer(String name, String role, String[] stack) {
 <img width="75%" src="https://streak-stats.demolab.com/?user=DhruvChaurasia3418&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </div>
 
+<details>
+<summary>📈 Expand contribution activity timeline</summary>
+
 <div align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=DhruvChaurasia3418&amp;theme=tokyo-night&amp;hide_border=true" width="100%" alt="GitHub activity graph" />
 </div>
 
-## `06` — Contribution matrix
+</details>
+
+## `05` — Contribution matrix
 
 <picture>
 <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DhruvChaurasia3418/DhruvChaurasia3418/output/github-contribution-grid-snake-dark.svg" />
